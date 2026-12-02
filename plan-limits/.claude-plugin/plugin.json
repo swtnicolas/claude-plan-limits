@@ -1,0 +1,10 @@
+{
+  "name": "plan-limits",
+  "version": "0.1.0",
+  "description": "Plan usage limits (5-hour and weekly) and session cost in the status line",
+  "author": {
+    "name": "Nicolás Rodríguez Salazar"
+  },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "swtnicolas",
+  "description": "Claude Code plugins by swtnicolas",
+  "owner": { "name": "Nicolás Rodríguez Salazar" },
+  "plugins": [{ "name": "plan-limits", "source": "./plan-limits" }]
+}
